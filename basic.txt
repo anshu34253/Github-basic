@@ -1,0 +1,48 @@
+mkdir github_local
+cd github_local
+ls   
+ls -Hidden //to find the hidden .git file
+
+git init
+
+git add .
+
+git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   basic.txt
+
+
+PS C:\VS Code\React\github_local> git status
+On branch main
+All conflicts fixed but you are still merging.
+  (use "git commit" to conclude merge)
+
+Changes to be committed:
+        new file:   react-basis.html
+        new file:   react-basis.js
+        new file:   robot.png
+        new file:   user.png
+
+PS C:\VS Code\React\github_local> git add .
+PS C:\VS Code\React\github_local> git commit -m "second push"
+[main 5b7d359] second push
+PS C:\VS Code\React\github_local> git status
+On branch main
+nothing to commit, working tree clean
+PS C:\VS Code\React\github_local> git push -u origin main
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (5/5), 468 bytes | 468.00 KiB/s, done.
+Total 5 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/anshu34253/Github-basic.git
+   5487a24..5b7d359  main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\VS Code\React\github_local> 
